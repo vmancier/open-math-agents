@@ -933,53 +933,63 @@ theorem full_dual_count {r m k l y h u : ℕ} {x : DoubleRow} (ans : ℕ)
 -- Checkpointed computations for r = 86 (k = 5, l = 70)
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private noncomputable def wide5At68 : List DoubleRow :=
-  eval% ((suggestTwo 5 1417710523 [68]).headD [])
+private noncomputable def wide5At72 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [72]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private theorem wide5Proof68 : StageTwo 5 1417710523 68 wide5At68 :=
+private theorem wide5Proof72 : StageTwo 5 1417710523 72 wide5At72 :=
   by decide +kernel
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private noncomputable def wide5At78 : List DoubleRow :=
-  eval% ((suggestTwo 5 1417710523 [78]).headD [])
+private noncomputable def wide5At81 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [81]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private theorem wide5Proof78 : StageTwo 5 1417710523 78 wide5At78 :=
-  stepTwo wide5Proof68 78 wide5At78 (by decide) (by decide +kernel)
+private theorem wide5Proof81 : StageTwo 5 1417710523 81 wide5At81 :=
+  stepTwo wide5Proof72 81 wide5At81 (by decide) (by decide +kernel)
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private noncomputable def wide5At84 : List DoubleRow :=
-  eval% ((suggestTwo 5 1417710523 [84]).headD [])
+private noncomputable def wide5At87 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [87]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private theorem wide5Proof84 : StageTwo 5 1417710523 84 wide5At84 :=
-  stepTwo wide5Proof78 84 wide5At84 (by decide) (by decide +kernel)
+private theorem wide5Proof87 : StageTwo 5 1417710523 87 wide5At87 :=
+  stepTwo wide5Proof81 87 wide5At87 (by decide) (by decide +kernel)
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private noncomputable def wide5At90 : List DoubleRow :=
-  eval% ((suggestTwo 5 1417710523 [90]).headD [])
+private noncomputable def wide5At91 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [91]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private theorem wide5Proof90 : StageTwo 5 1417710523 90 wide5At90 :=
-  stepTwo wide5Proof84 90 wide5At90 (by decide) (by decide +kernel)
+private theorem wide5Proof91 : StageTwo 5 1417710523 91 wide5At91 :=
+  stepTwo wide5Proof87 91 wide5At91 (by decide) (by decide +kernel)
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private noncomputable def wide5At96 : List DoubleRow :=
-  eval% ((suggestTwo 5 1417710523 [96]).headD [])
+private noncomputable def wide5At95 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [95]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private theorem wide5Proof96 : StageTwo 5 1417710523 96 wide5At96 :=
-  stepTwo wide5Proof90 96 wide5At96 (by decide) (by decide +kernel)
+private theorem wide5Proof95 : StageTwo 5 1417710523 95 wide5At95 :=
+  stepTwo wide5Proof91 95 wide5At95 (by decide) (by decide +kernel)
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private noncomputable def wide5At99 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [99]).headD [])
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private theorem wide5Proof99 : StageTwo 5 1417710523 99 wide5At99 :=
+  stepTwo wide5Proof95 99 wide5At99 (by decide) (by decide +kernel)
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
@@ -989,17 +999,37 @@ private noncomputable def wide5At104 : List DoubleRow :=
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
 private theorem wide5Proof104 : StageTwo 5 1417710523 104 wide5At104 :=
-  stepTwo wide5Proof96 104 wide5At104 (by decide) (by decide +kernel)
+  stepTwo wide5Proof99 104 wide5At104 (by decide) (by decide +kernel)
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private noncomputable def wide5At114 : List DoubleRow :=
-  eval% ((suggestTwo 5 1417710523 [114]).headD [])
+private noncomputable def wide5At110 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [110]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
-private theorem wide5Proof114 : StageTwo 5 1417710523 114 wide5At114 :=
-  stepTwo wide5Proof104 114 wide5At114 (by decide) (by decide +kernel)
+private theorem wide5Proof110 : StageTwo 5 1417710523 110 wide5At110 :=
+  stepTwo wide5Proof104 110 wide5At110 (by decide) (by decide +kernel)
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private noncomputable def wide5At117 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [117]).headD [])
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private theorem wide5Proof117 : StageTwo 5 1417710523 117 wide5At117 :=
+  stepTwo wide5Proof110 117 wide5At117 (by decide) (by decide +kernel)
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private noncomputable def wide5At125 : List DoubleRow :=
+  eval% ((suggestTwo 5 1417710523 [125]).headD [])
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private theorem wide5Proof125 : StageTwo 5 1417710523 125 wide5At125 :=
+  stepTwo wide5Proof117 125 wide5At125 (by decide) (by decide +kernel)
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
@@ -1009,7 +1039,7 @@ private noncomputable def wide5At132 : List DoubleRow :=
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
 private theorem wide5Proof132 : StageTwo 5 1417710523 132 wide5At132 :=
-  stepTwo wide5Proof114 132 wide5At132 (by decide) (by decide +kernel)
+  stepTwo wide5Proof125 132 wide5At132 (by decide) (by decide +kernel)
 
 private noncomputable def wide5Value : DoubleRow := readTwo wide5At132 5
 
@@ -1088,13 +1118,23 @@ private theorem r70Proof105 : Stage 70 1417710523 105 r70At105 :=
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
+private noncomputable def r70At118 : List ℕ :=
+  eval% ((suggestSingle 70 1417710523 [118]).headD [])
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
+private theorem r70Proof118 : Stage 70 1417710523 118 r70At118 :=
+  stepSingle r70Proof105 118 r70At118 (by decide) (by decide +kernel)
+
+set_option maxRecDepth 40000 in
+set_option maxHeartbeats 12000000 in
 private noncomputable def r70At132 : List ℕ :=
   eval% ((suggestSingle 70 1417710523 [132]).headD [])
 
 set_option maxRecDepth 40000 in
 set_option maxHeartbeats 12000000 in
 private theorem r70Proof132 : Stage 70 1417710523 132 r70At132 :=
-  stepSingle r70Proof105 132 r70At132 (by decide) (by decide +kernel)
+  stepSingle r70Proof118 132 r70At132 (by decide) (by decide +kernel)
 
 private noncomputable def r70Value : ℕ := readAt r70At132 70
 
